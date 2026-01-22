@@ -1,0 +1,17 @@
+{
+  "appTitle": "Cash Notebook",
+  "home": "Home",
+  "addTransaction": "Add Transaction",
+  "income": "Income",
+  "expense": "Expense",
+  "balance": "Balance",
+  "transactions": "Transactions",
+  "categories": "Categories",
+  "reports": "Reports",
+  "settings": "Settings",
+  "darkMode": "Dark Mode",
+  "language": "Language",
+  "profile": "Profile",
+  "budget": "Budget",
+  "about": "About"
+}

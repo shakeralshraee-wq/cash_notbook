@@ -1,0 +1,17 @@
+{
+  "appTitle": "دفتر النقدية",
+  "home": "الرئيسية",
+  "addTransaction": "إضافة عملية",
+  "income": "دخل",
+  "expense": "مصروف",
+  "balance": "الرصيد",
+  "transactions": "المعاملات",
+  "categories": "الفئات",
+  "reports": "التقارير",
+  "settings": "الإعدادات",
+  "darkMode": "الوضع الداكن",
+  "language": "اللغة",
+  "profile": "الملف الشخصي",
+  "budget": "الميزانية",
+  "about": "حول التطبيق"
+}
